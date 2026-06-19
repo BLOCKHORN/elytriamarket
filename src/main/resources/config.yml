@@ -1,0 +1,9 @@
+database:
+  host: "aws-0-eu-central-1.pooler.supabase.com"
+  port: 5432
+  name: "postgres"
+  user: "postgres.srucovjfkqeffeytusrg"
+  password: "FlancraftAPI_12_34%"
+server:
+  name: "survival"
+market_frozen: false

@@ -1,0 +1,12 @@
+name: FlanMarket
+version: 1.0.0
+main: me.flancraft.flanmarket.FlanMarket
+api-version: 1.20
+depend: [PlaceholderAPI, CoinsEngine]
+
+commands:
+  flanmarket:
+    description: Comandos principales del mercado
+    aliases: [bolsa]
+  boss:
+    description: Teletransportate al Oso Bajista o forzar su spawn
